@@ -1,11 +1,11 @@
 ![github-header-image](https://github.com/MH-Shawon/MH-Shawon/assets/97009064/fd7dffe0-b109-4324-9080-4fbd6506db69)
 
 ### Hi there I'm <a href="https://mohsin-hossain.vercel.app/">Mohsin Hossain</a>  
-#### Front-end Developer
+#### Full-stack Developer
 
 - 🌱 I’m currently learning React JS  
 - 👯 I’m looking to collaborate on GitHub  
-- 💬 Ask me about Web Developing  
+- 💬 Ask me about web development  
 - ⚡ Fun fact: I love to travel and read novels  
 
 👨‍💻 Want to know more about me?  
