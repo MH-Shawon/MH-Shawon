@@ -1,4 +1,4 @@
-<img width="100%" height="80%" alt="Minimal Dark Developer Banner" src="https://github.com/user-attachments/assets/9cf49d4f-8a4f-4e39-9a5a-3ce21225efa5" />
+<img width="100%" height="60%" alt="Minimal Dark Developer Banner" src="https://github.com/user-attachments/assets/9cf49d4f-8a4f-4e39-9a5a-3ce21225efa5" />
 
 
 ### Hi there I'm <a href="https://mohsin-hossain.vercel.app/">Mohsin Hossain</a>  
