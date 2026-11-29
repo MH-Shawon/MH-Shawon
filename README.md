@@ -1,4 +1,5 @@
-![github-header-image](https://github.com/MH-Shawon/MH-Shawon/assets/97009064/fd7dffe0-b109-4324-9080-4fbd6506db69)
+<img width="2048" height="768" alt="Minimal Dark Developer Banner" src="https://github.com/user-attachments/assets/9cf49d4f-8a4f-4e39-9a5a-3ce21225efa5" />
+
 
 ### Hi there I'm <a href="https://mohsin-hossain.vercel.app/">Mohsin Hossain</a>  
 #### Full-stack Developer
